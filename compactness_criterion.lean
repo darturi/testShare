@@ -12,7 +12,7 @@ theorem compactness_criterion {α ι : Type*} [TopologicalSpace α] [CompactSpac
   exact ⟨s, by
     intro x
     have hx : x ∈ ⋃ i ∈ s, U i := by
-      simpa using hs x (by simp)
+      simpa using hs (by simp : x ∈ (Set.univ : Set α))
     simpa [Set.mem_iUnion] using hx⟩
 
 end Lea.P6a4584b313b8ddc4ba20e377
